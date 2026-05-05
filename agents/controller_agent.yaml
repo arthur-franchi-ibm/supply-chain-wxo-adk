@@ -72,6 +72,7 @@ collaborators:
   - procurement_agent
   - compliance_agent
   - logistics_agent
+  - pdf_inventory_agent
 
 tools:
   - generate_sales_forecast
