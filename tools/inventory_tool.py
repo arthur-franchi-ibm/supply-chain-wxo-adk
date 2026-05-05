@@ -20,9 +20,9 @@ def check_inventory_levels() -> list:
     """
     try:
         data = {
-            "sku": ["SKU001", "SKU002", "SKU003", "SKU004"],
-            "current_stock": [5, 12, 2, 20],
-            "reorder_level": [10, 10, 5, 15],
+            "sku": ["SKU001", "SKU002", "SKU003", "SKU004", "SKU005", "SKU006"],
+            "current_stock": [28, 65, 18, 92, 41, 14],
+            "reorder_level": [35, 50, 25, 70, 30, 20],
         }
         df = pd.DataFrame(data)
         df["action"] = df.apply(
